@@ -1,6 +1,22 @@
+# Python
+.venv/
 venv/
-target/
-dbt_packages/
-logs/
-.DS_Store
+__pycache__/
+*.pyc
+
+# dbt artifacts
+**/target/
+**/dbt_packages/
+**/logs/
+
+# DuckDB
 *.duckdb
+*.duckdb.tmp/
+
+# Data
+data/
+**/data/
+
+# Editor/OS
+.vscode/
+.DS_Store
