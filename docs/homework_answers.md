@@ -9,6 +9,9 @@ Projeto executado com DuckDB local e dbt Core.
 **dbt will fail the test, returning a non-zero exit code**
 
 ## QUESTÃO 3
+```bash
+nano requirements.txt
+```
 `COUNT(*) FROM prod.fct_monthly_zone_revenue` = **12184**
 
 ## QUESTÃO 4
